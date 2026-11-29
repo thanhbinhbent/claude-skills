@@ -34,18 +34,39 @@
     "sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
     "skill": "api-and-interface-design"
   },
+  "api-design": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "api-design"
+  },
+  "application-security": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "application-security"
+  },
   "apply-renovate-prs": {
     "source": "sivalabs",
     "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
     "ref": "main",
-    "sha": "6a3a8f2043373a1b8d6c3051bc28aa7a91731f6a",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
     "skill": "apply-renovate-prs"
+  },
+  "architecture-guidelines": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "architecture-guidelines"
   },
   "ask-matt": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "ask-matt"
   },
   "async-profiler": {
@@ -54,6 +75,13 @@
     "ref": "main",
     "sha": "c5c74c9e955792357546192df01c9d5d9f44440d",
     "skill": "async-profiler"
+  },
+  "authentication-authorization": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "authentication-authorization"
   },
   "backend-patterns": {
     "source": "ashfaqbs",
@@ -108,7 +136,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "code-review"
   },
   "code-review-and-quality": {
@@ -129,8 +157,15 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "codebase-design"
+  },
+  "configuration-and-secrets": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "configuration-and-secrets"
   },
   "constraint-driven-development": {
     "source": "addyosmani",
@@ -146,12 +181,33 @@
     "sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
     "skill": "context-engineering"
   },
+  "data-access-and-migrations": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "data-access-and-migrations"
+  },
+  "database-design": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "database-design"
+  },
   "debugging-and-error-recovery": {
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
     "sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
     "skill": "debugging-and-error-recovery"
+  },
+  "deployment-and-delivery": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "deployment-and-delivery"
   },
   "deprecation-and-migration": {
     "source": "addyosmani",
@@ -164,7 +220,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "diagnosing-bugs"
   },
   "diagnosing-superpowers": {
@@ -213,7 +269,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "domain-modeling"
   },
   "doubt-driven-development": {
@@ -236,6 +292,13 @@
     "ref": "main",
     "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
     "skill": "executing-plans"
+  },
+  "external-integrations-and-messaging": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "external-integrations-and-messaging"
   },
   "finishing-a-development-branch": {
     "source": "superpowers",
@@ -269,7 +332,7 @@
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "git-guardrails-claude-code"
   },
   "git-workflow-and-versioning": {
@@ -283,28 +346,28 @@
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "grill-me"
   },
   "grill-with-docs": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "grill-with-docs"
   },
   "grilling": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "grilling"
   },
   "handoff": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "handoff"
   },
   "idea-refine": {
@@ -318,21 +381,21 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "implement"
   },
   "implement-spec": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "implement-spec"
   },
   "improve-codebase-architecture": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "improve-codebase-architecture"
   },
   "incremental-implementation": {
@@ -367,7 +430,7 @@
     "source": "sivalabs",
     "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
     "ref": "main",
-    "sha": "6a3a8f2043373a1b8d6c3051bc28aa7a91731f6a",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
     "skill": "java-code-review"
   },
   "java-coding-standards": {
@@ -395,7 +458,7 @@
     "source": "sivalabs",
     "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
     "ref": "main",
-    "sha": "6a3a8f2043373a1b8d6c3051bc28aa7a91731f6a",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
     "skill": "jspecify"
   },
   "kafka-patterns": {
@@ -416,8 +479,15 @@
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "migrate-to-shoehorn"
+  },
+  "observability": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "observability"
   },
   "observability-and-instrumentation": {
     "source": "addyosmani",
@@ -430,7 +500,7 @@
     "source": "sivalabs",
     "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
     "ref": "main",
-    "sha": "6a3a8f2043373a1b8d6c3051bc28aa7a91731f6a",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
     "skill": "pair-programming"
   },
   "pdf": {
@@ -472,21 +542,21 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "pr"
   },
   "progen": {
     "source": "sivalabs",
     "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
     "ref": "main",
-    "sha": "6a3a8f2043373a1b8d6c3051bc28aa7a91731f6a",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
     "skill": "progen"
   },
   "prototype": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "prototype"
   },
   "python-patterns": {
@@ -510,6 +580,13 @@
     "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
     "skill": "receiving-code-review"
   },
+  "reliability-and-performance": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "reliability-and-performance"
+  },
   "requesting-code-review": {
     "source": "superpowers",
     "repo": "https://github.com/obra/superpowers.git",
@@ -521,21 +598,21 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "research"
   },
   "retro": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "retro"
   },
   "scaffold-exercises": {
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "scaffold-exercises"
   },
   "security-and-hardening": {
@@ -556,14 +633,14 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "setup-matt-pocock-skills"
   },
   "setup-pre-commit": {
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "setup-pre-commit"
   },
   "shipping-and-launch": {
@@ -601,18 +678,25 @@
     "sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
     "skill": "spec-driven-development"
   },
+  "spec-writer": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "spec-writer"
+  },
   "spring-boot": {
     "source": "sivalabs",
     "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
     "ref": "main",
-    "sha": "6a3a8f2043373a1b8d6c3051bc28aa7a91731f6a",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
     "skill": "spring-boot"
   },
   "spring-modulith-verifier": {
     "source": "sivalabs",
     "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
     "ref": "main",
-    "sha": "6a3a8f2043373a1b8d6c3051bc28aa7a91731f6a",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
     "skill": "spring-modulith-verifier"
   },
   "springboot-patterns": {
@@ -661,15 +745,22 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "tdd"
   },
   "teach": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "teach"
+  },
+  "technical-decision-making": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "technical-decision-making"
   },
   "test-driven-development": {
     "source": "superpowers",
@@ -677,6 +768,13 @@
     "ref": "main",
     "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
     "skill": "test-driven-development"
+  },
+  "testing-strategy": {
+    "source": "sivalabs",
+    "repo": "https://github.com/sivaprasadreddy/sivalabs-agent-skills.git",
+    "ref": "main",
+    "sha": "a62247043e98b266e578d1aa6a35e97412c5f2cb",
+    "skill": "testing-strategy"
   },
   "theme-factory": {
     "source": "anthropics-skills",
@@ -689,28 +787,28 @@
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "to-questionnaire"
   },
   "to-spec": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "to-spec"
   },
   "to-tickets": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "to-tickets"
   },
   "triage": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "triage"
   },
   "using-agent-skills": {
@@ -745,14 +843,14 @@
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "wait-what"
   },
   "wayfinder": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "wayfinder"
   },
   "web-artifacts-builder": {
@@ -773,14 +871,14 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "wizard"
   },
   "writing-for-agents": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
     "skill": "writing-for-agents"
   },
   "writing-plans": {

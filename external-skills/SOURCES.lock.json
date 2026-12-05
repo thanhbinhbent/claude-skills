@@ -3,7 +3,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "academy-guide"
   },
   "accessibility-engineering": {
@@ -24,7 +24,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "algorithmic-art"
   },
   "api-and-interface-design": {
@@ -66,7 +66,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "ask-matt"
   },
   "async-profiler": {
@@ -101,7 +101,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "brand-guidelines"
   },
   "browser-testing-with-devtools": {
@@ -115,7 +115,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "canvas-design"
   },
   "ci-cd-and-automation": {
@@ -129,14 +129,14 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "claude-api"
   },
   "code-review": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "code-review"
   },
   "code-review-and-quality": {
@@ -157,7 +157,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "codebase-design"
   },
   "configuration-and-secrets": {
@@ -220,7 +220,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "diagnosing-bugs"
   },
   "diagnosing-superpowers": {
@@ -234,7 +234,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "discernment-nudge"
   },
   "dispatching-parallel-agents": {
@@ -248,7 +248,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "doc-coauthoring"
   },
   "documentation-and-adrs": {
@@ -262,14 +262,14 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "docx"
   },
   "domain-modeling": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "domain-modeling"
   },
   "doubt-driven-development": {
@@ -311,7 +311,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "frontend-design"
   },
   "frontend-patterns": {
@@ -332,7 +332,7 @@
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "git-guardrails-claude-code"
   },
   "git-workflow-and-versioning": {
@@ -346,28 +346,28 @@
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "grill-me"
   },
   "grill-with-docs": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "grill-with-docs"
   },
   "grilling": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "grilling"
   },
   "handoff": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "handoff"
   },
   "idea-refine": {
@@ -381,21 +381,21 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "implement"
   },
   "implement-spec": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "implement-spec"
   },
   "improve-codebase-architecture": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "improve-codebase-architecture"
   },
   "incremental-implementation": {
@@ -409,7 +409,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "internal-comms"
   },
   "interview-me": {
@@ -472,14 +472,14 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "mcp-builder"
   },
   "migrate-to-shoehorn": {
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "migrate-to-shoehorn"
   },
   "observability": {
@@ -507,7 +507,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "pdf"
   },
   "performance-optimization": {
@@ -535,14 +535,14 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "pptx"
   },
   "pr": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "pr"
   },
   "progen": {
@@ -556,7 +556,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "prototype"
   },
   "python-patterns": {
@@ -598,21 +598,21 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "research"
   },
   "retro": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "retro"
   },
   "scaffold-exercises": {
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "scaffold-exercises"
   },
   "security-and-hardening": {
@@ -633,14 +633,14 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "setup-matt-pocock-skills"
   },
   "setup-pre-commit": {
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "setup-pre-commit"
   },
   "shipping-and-launch": {
@@ -654,14 +654,14 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "skill-creator"
   },
   "slack-gif-creator": {
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "slack-gif-creator"
   },
   "source-driven-development": {
@@ -752,14 +752,14 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "tdd"
   },
   "teach": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "teach"
   },
   "technical-decision-making": {
@@ -787,35 +787,35 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "theme-factory"
   },
   "to-questionnaire": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "to-questionnaire"
   },
   "to-spec": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "to-spec"
   },
   "to-tickets": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "to-tickets"
   },
   "triage": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "triage"
   },
   "using-agent-skills": {
@@ -850,42 +850,42 @@
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "wait-what"
   },
   "wayfinder": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "wayfinder"
   },
   "web-artifacts-builder": {
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "web-artifacts-builder"
   },
   "webapp-testing": {
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "webapp-testing"
   },
   "wizard": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "wizard"
   },
   "writing-for-agents": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+    "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
     "skill": "writing-for-agents"
   },
   "writing-plans": {
@@ -906,7 +906,7 @@
     "source": "anthropics-skills",
     "repo": "https://github.com/anthropics/skills.git",
     "ref": "main",
-    "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skill": "xlsx"
   }
 }

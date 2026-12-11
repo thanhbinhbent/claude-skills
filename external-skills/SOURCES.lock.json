@@ -66,7 +66,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "ask-matt"
   },
   "async-profiler": {
@@ -136,7 +136,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "code-review"
   },
   "code-review-and-quality": {
@@ -157,7 +157,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "codebase-design"
   },
   "configuration-and-secrets": {
@@ -220,7 +220,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "diagnosing-bugs"
   },
   "diagnosing-superpowers": {
@@ -269,7 +269,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "domain-modeling"
   },
   "doubt-driven-development": {
@@ -332,7 +332,7 @@
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "git-guardrails-claude-code"
   },
   "git-workflow-and-versioning": {
@@ -346,28 +346,28 @@
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "grill-me"
   },
   "grill-with-docs": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "grill-with-docs"
   },
   "grilling": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "grilling"
   },
   "handoff": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "handoff"
   },
   "idea-refine": {
@@ -381,21 +381,21 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "implement"
   },
   "implement-spec": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "implement-spec"
   },
   "improve-codebase-architecture": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "improve-codebase-architecture"
   },
   "incremental-implementation": {
@@ -479,7 +479,7 @@
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "migrate-to-shoehorn"
   },
   "observability": {
@@ -542,7 +542,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "pr"
   },
   "progen": {
@@ -556,7 +556,7 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "prototype"
   },
   "python-patterns": {
@@ -598,21 +598,21 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "research"
   },
   "retro": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "retro"
   },
   "scaffold-exercises": {
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "scaffold-exercises"
   },
   "security-and-hardening": {
@@ -633,14 +633,14 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "setup-matt-pocock-skills"
   },
   "setup-pre-commit": {
     "source": "mattpocock-misc",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "setup-pre-commit"
   },
   "shipping-and-launch": {
@@ -752,14 +752,14 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "tdd"
   },
   "teach": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "teach"
   },
   "technical-decision-making": {
@@ -794,28 +794,28 @@
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "to-questionnaire"
   },
   "to-spec": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "to-spec"
   },
   "to-tickets": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "to-tickets"
   },
   "triage": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "triage"
   },
   "using-agent-skills": {
@@ -850,14 +850,14 @@
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "wait-what"
   },
   "wayfinder": {
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "wayfinder"
   },
   "web-artifacts-builder": {
@@ -878,14 +878,14 @@
     "source": "mattpocock-eng",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "wizard"
   },
   "writing-for-agents": {
     "source": "mattpocock-prod",
     "repo": "https://github.com/mattpocock/skills.git",
     "ref": "main",
-    "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+    "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
     "skill": "writing-for-agents"
   },
   "writing-plans": {

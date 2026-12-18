@@ -734,11 +734,18 @@
     "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "skill": "systematic-debugging"
   },
+  "taste-copywriting": {
+    "source": "taste-skill",
+    "repo": "https://github.com/Leonxlnx/taste-skill.git",
+    "ref": "main",
+    "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+    "skill": "taste-copywriting"
+  },
   "taste-skill": {
     "source": "taste-skill",
     "repo": "https://github.com/Leonxlnx/taste-skill.git",
     "ref": "main",
-    "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
     "skill": "taste-skill"
   },
   "tdd": {

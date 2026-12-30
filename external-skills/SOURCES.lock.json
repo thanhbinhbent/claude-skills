@@ -10,14 +10,14 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "accessibility-engineering"
   },
   "addyosmani-test-driven-development": {
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "test-driven-development"
   },
   "algorithmic-art": {
@@ -31,7 +31,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "api-and-interface-design"
   },
   "api-design": {
@@ -108,7 +108,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "browser-testing-with-devtools"
   },
   "canvas-design": {
@@ -122,7 +122,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "ci-cd-and-automation"
   },
   "claude-api": {
@@ -143,14 +143,14 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "code-review-and-quality"
   },
   "code-simplification": {
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "code-simplification"
   },
   "codebase-design": {
@@ -171,14 +171,14 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "constraint-driven-development"
   },
   "context-engineering": {
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "context-engineering"
   },
   "data-access-and-migrations": {
@@ -199,7 +199,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "debugging-and-error-recovery"
   },
   "deployment-and-delivery": {
@@ -213,7 +213,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "deprecation-and-migration"
   },
   "diagnosing-bugs": {
@@ -255,7 +255,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "documentation-and-adrs"
   },
   "docx": {
@@ -276,7 +276,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "doubt-driven-development"
   },
   "eval-harness": {
@@ -325,7 +325,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "frontend-ui-engineering"
   },
   "git-guardrails-claude-code": {
@@ -339,7 +339,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "git-workflow-and-versioning"
   },
   "grill-me": {
@@ -374,7 +374,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "idea-refine"
   },
   "implement": {
@@ -402,7 +402,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "incremental-implementation"
   },
   "internal-comms": {
@@ -416,7 +416,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "interview-me"
   },
   "iterative-retrieval": {
@@ -493,7 +493,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "observability-and-instrumentation"
   },
   "pair-programming": {
@@ -514,14 +514,14 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "performance-optimization"
   },
   "planning-and-task-breakdown": {
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "planning-and-task-breakdown"
   },
   "postgres-patterns": {
@@ -619,7 +619,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "security-and-hardening"
   },
   "security-review": {
@@ -640,7 +640,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "shipping-and-launch"
   },
   "skill-creator": {
@@ -661,14 +661,14 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "source-driven-development"
   },
   "spec-driven-development": {
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "spec-driven-development"
   },
   "spec-impl": {
@@ -822,7 +822,7 @@
     "source": "addyosmani",
     "repo": "https://github.com/addyosmani/agent-skills.git",
     "ref": "main",
-    "sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
     "skill": "using-agent-skills"
   },
   "using-git-worktrees": {
